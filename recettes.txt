@@ -1,0 +1,328 @@
+﻿Salade tomate,entree,Laver les tomates couper en morceaux puis ajouter la salade et melanger avant de servir
+Salade,Tomate
+2,1
+
+
+Salade fromage,entree,Couper le fromage en des ajouter a la salade puis melanger doucement
+Salade,Fromage
+1,50
+
+
+Oeuf mimosa,entree,Cuire les oeufs durs retirer le jaune melanger avec la creme puis garnir les blancs
+Oeuf,Creme
+2,30
+
+
+Tomates au jambon,entree,Couper les tomates en tranches enrouler le jambon autour et disposer dans une assiette
+Tomate,Jambon
+2,50
+
+
+Salade complete,entree,Preparer tous les ingredients couper assembler puis melanger avant de servir
+Tomate,Salade,Jambon,Oeuf
+1,1,50,1
+
+
+Salade tomate concombre,entree,Laver les tomates et le concombre puis couper en morceaux egaux ajouter un filet de vinaigre et melanger doucement
+Tomate,Concombre,Vinaigre blanc
+2,1,10
+
+
+Carottes rapees a la vinaigrette,entree,Eplucher et raper les carottes preparer une vinaigrette et melanger delicatement
+Carotte,Huile d olive,Vinaigre blanc,Sel
+2,10,5,1
+
+
+Salade de betteraves et oignons,entree,Eplucher les betteraves et couper en des emincer l oignon melanger le tout dans un saladier
+Betterave crue,Oignon,Huile d olive
+2,1,10
+
+
+Oeufs mimosa classique,entree,Cuire les oeufs durs 10 minutes ecaler les separer en blanc et jaune melanger les jaunes avec la creme puis garnir les blancs
+Oeuf,Creme
+2,30
+
+
+Salade avocat tomate,entree,Couper l avocat et les tomates en morceaux disposer dans un saladier et melanger legerement
+Avocat,Tomate
+1,2
+
+
+Soupe legumes maison,entree,Laver et couper tous les legumes en petits morceaux puis cuire dans de l eau avec un peu de sel pendant 20 minutes
+Carotte,Pomme de terre,Chou blanc
+2,100,50
+
+
+Poulet riz aux legumes,plat,Cuire le riz et le poulet separement dans de l eau et une poele puis melanger avec des legumes sautes
+Poulet,Riz,Courgette,Carotte
+200,150,100,2
+
+
+Steak pommes de terre,plat,Faire cuire les pommes de terre au four ou a l eau puis griller le steak et servir chaud
+Steak,Pomme de terre
+200,200
+
+
+Pates au fromage,plat,Cuire les pates dans l eau bouillante puis ajouter le fromage et melanger jusqu a ce qu il fonde
+Pates,Fromage
+200,50
+
+
+Omelette aux champignons,plat,Battre les oeufs laver et couper les champignons puis cuire les champignons a la poele avant de verser les oeufs
+Oeuf,Champignon de Paris
+3,150
+
+
+Poulet pommes de terre carottes,plat,Faire cuire le poulet au four ajouter les pommes de terre et les carottes couper puis laisser dorer
+Poulet,Pomme de terre,Carotte
+200,200,2
+
+
+Riz aux lentilles,plat,Cuire les lentilles et le riz separement puis melanger et servir chaud
+Riz,Lentilles vertes
+150,150
+
+
+Salade complete,entree,Couper tous les legumes et le jambon et disposer dans un saladier melanger doucement
+Salade,Tomate,Jambon,Oeuf
+1,2,50,1
+
+
+Poelee de courgettes au poulet,plat,Couper les courgettes et le poulet en morceaux puis faire revenir ensemble 10 minutes
+Poulet,Courgette
+150,100
+
+
+Oeufs au fromage,plat,Battre les oeufs ajouter le fromage et cuire a la poele jusqu a ce que le fromage fonde
+Oeuf,Fromage
+2,50
+
+
+Salade pomme banane,dessert,Couper les fruits en morceaux egaux puis melanger doucement dans un bol
+Pomme,Banane
+1,1
+
+
+Banane chocolat,dessert,Couper la banane en rondelles faire fondre le chocolat puis napper les rondelles
+Banane,Chocolat
+1,30
+
+
+Pomme au sucre,dessert,Couper la pomme en morceaux saupoudrer de sucre et servir frais
+Pomme,Sucre
+1,10
+
+
+Creme chocolat,dessert,Faire chauffer la creme ajouter le chocolat puis remuer jusqu a obtenir une texture lisse
+Creme,Chocolat
+50,30
+
+
+Omelette sucree,dessert,Battre les oeufs ajouter le sucre puis cuire a la poele et servir chaud
+Oeuf,Sucre
+2,10
+
+
+Salade poivron tomate,entree,Laver et couper les poivrons et les tomates en des egaux puis melanger doucement avec un filet d huile
+Poivron,Tomate,Huile d olive
+1,2,10
+
+
+Carottes et pommes de terre roties,plat,eplucher les carottes et pommes de terre couper en morceaux, assaisonner puis cuire au four 25 minutes
+Carotte,Pomme de terre,Huile d olive
+1,2,10
+
+
+Poulet aux champignons,plat,Couper le poulet et les champignons en morceaux faire revenir a la poele 10 minutes puis assaisonner et servir chaud
+Poulet,Champignon de Paris
+200,100
+
+
+Riz aux legumes sautes,plat,Cuire le riz laver et couper les legumes faire sauter les legumes puis melanger avec le riz chaud
+Riz,Carotte,Courgette
+150,2,100
+
+
+Omelette au jambon,entree,Battre les oeufs couper le jambon en petits morceaux faire revenir a la poele puis ajouter les oeufs et cuire
+Oeuf,Jambon
+2,50
+
+
+Salade d avocat et poire,entree,Couper la poire et l avocat en morceaux melanger dans un bol puis servir frais
+Poire,Avocat
+1,1
+
+
+Soupe de legumes maison,entree,Couper tous les legumes en petits des puis cuire 20 minutes dans l eau avec un peu de sel
+Carotte,Pomme de terre,Chou blanc
+2,100,50
+
+
+Salade de betteraves et carottes,entree,Couper les betteraves et les carottes en des egaux puis melanger doucement
+Betterave crue,Carotte
+2,2
+
+
+pates au poulet,plat,Cuire les pates cuire le poulet coupe en morceaux puis melanger le tout chaud
+Pates,Poulet
+200,150
+
+
+Riz au poulet et carottes,plat,Cuire le riz et le poulet separer puis faire revenir les carottes et melanger le tout avant de servir
+Riz,Poulet,Carotte
+150,150,2
+
+
+Salade de pommes et raisins,entree,Couper les pommes et raisins en morceaux melanger doucement dans un saladier
+Pomme,Raisin
+1,50
+
+
+Oeufs durs aux legumes,plat,Cuire les oeufs 10 minutes ecaler puis couper les legumes en petits des et melanger avec les oeufs
+Oeuf,Carotte,Courgette
+2,2,50
+
+
+Poulet a la creme,plat,Cuire le poulet dans une poele ajouter la creme puis laisser mijoter 10 minutes avant de servir
+Poulet,Creme
+200,50
+
+
+pates au jambon et fromage,plat,Cuire les pates couper le jambon en des ajouter le fromage puis melanger chaud
+Pates,Jambon,Fromage
+200,50,50
+
+
+Salade fraise banane,entree,Couper les fruits en morceaux egaux et melanger delicatement dans un bol
+Fraise,Banane
+100,1
+
+
+Crepes sucrees, dessert,Battre les oeufs avec un peu de lait ajouter la farine cuire a la poele puis saupoudrer de sucre
+Oeuf,Lait,Farine,Sucre
+2,50,50,10
+
+
+Banane au chocolat chaud,dessert,Couper la banane en rondelles faire fondre le chocolat et verser dessus
+Banane,Chocolat
+1,50
+
+
+Compote de pommes,dessert,Eplucher et couper les pommes cuire a feu doux avec un peu de sucre puis mixer
+Pomme,Sucre
+2,20
+
+
+Salade de fruits simple,dessert,Couper differents fruits en morceaux reguliers melanger dans un bol puis servir frais
+Pomme,Banane,Orange
+1,1,1
+
+
+Yaourt aux fraises,dessert,Couper les fraises en petits morceaux ajouter au yaourt puis melanger doucement
+Yaourt nature,Fraise
+1,50
+
+
+Salade concombre avocat,entree,Laver le concombre et couper l avocat en morceaux egaux, melanger doucement dans un saladier avec un filet de jus de citron
+Concombre,Avocat,Citron
+1,1,1
+
+
+Soupe poireaux pommes de terre,entree,Laver et couper les poireaux et pommes de terre en morceaux, cuire 20 minutes dans l eau, mixer legerement avant de servir
+Poireau,Pomme de terre
+100,100
+
+
+Salade carottes betteraves,entree,raper les carottes et couper les betteraves en des egaux, melanger doucement puis assaisonner avec un filet d huile
+Carotte,Betterave crue,Huile d olive
+1,100,10
+
+
+Oeufs brouilles au fromage,plat,Battre les oeufs, ajouter le fromage rpe, cuire dans une poele chaude en remuant constamment jusqu a consistance cremeuse
+Oeuf,Fromage
+2,50
+
+
+Poulet poele aux champignons,plat,Couper le poulet et les champignons en morceaux, faire revenir 10 minutes dans une poele chaude puis servir
+Poulet,Champignon de Paris
+200,100
+
+
+Riz saute aux legumes,plat,Cuire le riz, couper les legumes en des, faire sauter les legumes 5 minutes puis ajouter le riz et melanger
+Riz,Carotte,Courgette
+150,2,100
+
+
+pates jambon fromage,plat,Cuire les pates, couper le jambon en des, ajouter le fromage puis melanger chaud
+Pates,Jambon,Fromage
+200,50,50
+
+
+Salade fruits varies,dessert,Couper differents fruits en morceaux, melanger delicatement dans un bol puis servir frais
+Pomme,Banane,Fraise
+1,1,50
+
+
+Banane flambee au chocolat,dessert,Couper la banane en deux dans le sens de la longueur, faire fondre le chocolat et verser dessus, servir chaud
+Banane,Chocolat
+1,50
+
+
+Compote pomme banane,dessert,Eplucher et couper la pomme et la banane, cuire 10 minutes a feu doux puis ecraser et servir tiede
+Pomme,Banane
+2,1
+
+
+Salade poivron concombre,entree,Laver et couper les poivrons et le concombre en des egaux, melanger avec un filet de vinaigre et sel
+Poivron,Concombre,Vinaigre blanc,Sel
+1,1,5,1
+
+
+Omelette aux tomates,plat,Battre les oeufs, couper les tomates en des, cuire les tomates 5 minutes a la poele puis ajouter les oeufs et laisser cuire doucement
+Oeuf,Tomate
+2,2
+
+
+Poulet roti aux pommes de terre,plat,Assaisonner le poulet, cuire au four 30 minutes, ajouter les pommes de terre coupees et laisser dorer 15 minutes
+Poulet,Pomme de terre
+200,200
+
+
+Salade betteraves carottes oeuf,entree,Couper les betteraves et carottes en des, cuire l oeuf dur, melanger le tout dans un saladier
+Betterave crue,Carotte,Oeuf
+100,1,2
+
+
+Riz aux oeufs,plat,Cuire le riz, battre les oeufs et cuire en omelette, couper en morceaux et melanger avec le riz chaud
+Riz,Oeuf
+150,2
+
+
+pates au poulet,plat,Cuire les pates, couper le poulet en des et cuire a la poele, melanger le tout chaud
+Pates,Poulet
+200,150
+
+
+Oeufs mimosa au jambon,entree,Cuire les oeufs durs, ecaler, melanger les jaunes avec un peu de creme et jambon hache, garnir les blancs
+Oeuf,Creme,Jambon
+2,30,50
+
+
+Poulet carottes courgettes,plat,Couper le poulet, carottes et courgettes en morceaux, faire revenir ensemble 15 minutes a la poele
+Poulet,Carotte,Courgette
+200,1,100
+
+
+Salade de fruits varies,dessert,Couper differents fruits en morceaux reguliers, melanger dans un bol puis servir frais
+Pomme,Banane,Fraise,Orange
+1,1,50,1
+
+
+Compote pomme poire,dessert,Eplucher et couper les pommes et poires, cuire 10 minutes a feu doux puis ecraser et servir tiede
+Pomme,Poire
+2,1
+
+
+Banane chocolat dessert,dessert,Couper la banane en rondelles, faire fondre le chocolat et napper les rondelles, servir frais ou tiede
+Banane,Chocolat
+1,50

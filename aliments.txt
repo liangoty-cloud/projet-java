@@ -1,0 +1,127 @@
+﻿Tomate,18,0.50,u,0
+Salade,15,0.80,u,0
+Fromage,350,1.20,g,30
+Oeuf,155,0.30,u,60
+Jambon,145,1.50,g,20
+Poulet,239,3.00,g,35
+Riz,130,0.60,g,0
+Pates,131,0.70,g,0
+Steak,271,4.00,g,30
+Pomme de terre,77,0.40,g,0
+Sucre,387,0.20,g,0
+Chocolat,546,1.80,g,0
+Pomme,52,0.50,u,0
+Banane,89,0.60,u,0
+Creme,340,1.00,g,0
+Farine,364,0.80,g,0
+Farine complete,340,0.90,g,0
+Semoule fine,360,0.80,g,0
+Couscous grain,370,0.90,g,0
+Riz basmati,130,1.00,g,0
+Riz complet,123,1.10,g,0
+Riz rond,130,0.90,g,0
+Maïs en grain,365,0.80,g,0
+Avoine,389,0.90,g,0
+Orge,354,0.85,g,0
+Ble,340,0.75,g,0
+Millet,378,0.90,g,0
+Sarrasin,343,1.00,g,5
+Lentilles vertes,116,0.90,g,0
+Lentilles corail,116,0.95,g,0
+Pois chiches secs,364,1.00,g,0
+Haricots blancs secs,333,0.90,g,0
+Haricots rouges secs,337,0.95,g,0
+Feves seches,341,0.90,g,0
+Soja sec,446,1.20,g,0
+Sucre blanc,387,0.20,g,0
+Sucre roux,380,0.25,g,0
+Cassonade,380,0.30,g,0
+Miel,304,1.80,g,0
+Sel fin,0,0.10,g,0
+Sel gros,0,0.10,g,0
+Poivre noir,251,0.40,g,0
+Paprika,282,0.50,g,0
+Cumin,375,0.50,g,0
+Curcuma,312,0.50,g,0
+Gingembre,80,0.60,g,0
+Cannelle,247,0.60,g,0
+Laurier,313,0.40,g,0
+Thym,276,0.40,g,0
+Persil,36,0.50,g,0
+Basilic,23,0.60,g,0
+Menthe,44,0.60,g,0
+Ail en poudre,331,0.70,g,0
+Oignon,341,0.70,g,0
+Huile d olive,884,1.50,ml,0
+Huile de colza,884,1.30,ml,0
+Huile de maïs,884,1.20,ml,0
+Huile de coco,892,1.80,ml,0
+Vinaigre blanc,18,0.40,ml,0
+Vinaigre balsamique,88,0.80,ml,0
+Sauce soja,53,1.20,ml,0
+Levure boulangere,325,0.60,g,0
+Levure chimique,53,0.40,g,0
+Bicarbonate alimentaire,0,0.40,g,0
+Lait,46,0.85,l,0
+Beurre doux,717,1.20,g,0
+Beurre sale,720,1.30,g,0
+Fromage blanc,80,0.70,g,20
+Yaourt nature,59,0.40,u,5
+Oeuf cru,155,0.30,u,50
+Blanc d  oeuf,52,0.20,u,30
+Jaune d  oeuf,322,0.20,u,30
+Poulet cru,239,3.00,g,40
+Boeuf cru,250,4.00,g,35
+Porc cru,242,3.50,g,40
+Dinde crue,135,3.00,g,40
+Poisson blanc cru,82,3.00,g,45
+Saumon cru,208,4.50,g,35
+Thon cru,132,3.50,g,40
+Crevettes crues,99,4.00,g,20
+Sardines crues,208,2.50,g,25
+Tofu,76,1.50,g,30
+Tomates concassees,18,0.60,g,0
+Maïs ,96,0.80,g,0
+Petits pois,81,0.80,g,0
+Orange,47,0.50,u,0
+Poire,57,0.55,u,0
+Citron,29,0.40,u,0
+Mandarine,53,0.45,u,0
+Clementine,47,0.45,u,0
+Raisin,69,0.60,g,0
+Fraise,32,0.70,g,0
+Kiwi,61,0.70,u,0
+Peche,39,0.60,u,0
+Abricot,48,0.60,u,0
+Prune,46,0.55,u,0
+Cerise,50,0.75,g,0
+Ananas,50,1.00,g,0
+Mangue,60,1.20,u,0
+Papaye,43,1.10,u,0
+Melon,34,0.90,g,0
+Pasteque,30,0.80,g,0
+Pamplemousse,42,0.60,u,0
+Myrtille,57,0.90,g,0
+Framboise,52,0.90,g,0
+Carotte,41,0.40,u,0
+Courgette,17,0.50,u,0
+Aubergine,25,0.60,u,0
+Poivron,31,0.70,u,5
+Concombre,16,0.50,u,0
+Brocoli,34,0.80,u,0
+Chou-fleur,25,0.80,u,0
+Chou blanc,25,0.60,u,0
+Chou rouge,31,0.60,u,0
+Haricots verts,31,0.70,g,0
+epinards frais,23,0.70,g,0
+Laitue iceberg,14,0.60,u,0
+Mache,21,0.60,g,0
+Roquette,25,0.60,g,0
+Radis,16,0.40,g,0
+Navet,28,0.50,u,0
+Betterave crue,43,0.60,u,0
+Poireau,61,0.70,u,0
+Celeri branche,16,0.60,u,0
+Champignon de Paris,22,0.80,g,20
+Avocat,140,2.50,u,5
+Sel,0,0.10,g,0
